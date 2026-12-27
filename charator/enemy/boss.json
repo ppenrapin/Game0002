@@ -1,0 +1,375 @@
+{
+  "frames": {
+    "Boss_17.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 108,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 0,
+        "w": 108,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 115
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "Boss_07.png": {
+      "frame": {
+        "x": 0,
+        "y": 115,
+        "w": 99,
+        "h": 114
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 0,
+        "w": 99,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 114
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "Boss_11.png": {
+      "frame": {
+        "x": 0,
+        "y": 229,
+        "w": 113,
+        "h": 113
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 113,
+        "h": 113
+      },
+      "sourceSize": {
+        "w": 114,
+        "h": 114
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "Boss_08.png": {
+      "frame": {
+        "x": 99,
+        "y": 115,
+        "w": 101,
+        "h": 113
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 0,
+        "w": 101,
+        "h": 113
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 114
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "Boss_06.png": {
+      "frame": {
+        "x": 108,
+        "y": 0,
+        "w": 95,
+        "h": 113
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 0,
+        "w": 95,
+        "h": 113
+      },
+      "sourceSize": {
+        "w": 114,
+        "h": 114
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "Boss_09.png": {
+      "frame": {
+        "x": 200,
+        "y": 113,
+        "w": 105,
+        "h": 112
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 1,
+        "w": 105,
+        "h": 112
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 114
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "Boss_16.png": {
+      "frame": {
+        "x": 203,
+        "y": 0,
+        "w": 114,
+        "h": 103
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 12,
+        "w": 114,
+        "h": 103
+      },
+      "sourceSize": {
+        "w": 114,
+        "h": 115
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "Boss_12.png": {
+      "frame": {
+        "x": 0,
+        "y": 342,
+        "w": 98,
+        "h": 103
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 11,
+        "w": 98,
+        "h": 103
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 114
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "Boss_18.png": {
+      "frame": {
+        "x": 0,
+        "y": 445,
+        "w": 96,
+        "h": 103
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 10,
+        "w": 96,
+        "h": 103
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 115
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "Boss_20.png": {
+      "frame": {
+        "x": 0,
+        "y": 548,
+        "w": 94,
+        "h": 103
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 12,
+        "w": 94,
+        "h": 103
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 115
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "Boss_19.png": {
+      "frame": {
+        "x": 0,
+        "y": 651,
+        "w": 88,
+        "h": 103
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 10,
+        "w": 88,
+        "h": 103
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 115
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "Boss_13.png": {
+      "frame": {
+        "x": 0,
+        "y": 754,
+        "w": 81,
+        "h": 102
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 11,
+        "w": 81,
+        "h": 102
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 114
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "Boss_14.png": {
+      "frame": {
+        "x": 0,
+        "y": 856,
+        "w": 93,
+        "h": 101
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 12,
+        "w": 93,
+        "h": 101
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 114
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "Boss_10.png": {
+      "frame": {
+        "x": 81,
+        "y": 754,
+        "w": 91,
+        "h": 99
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 14,
+        "w": 91,
+        "h": 99
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 114
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "Boss_15.png": {
+      "frame": {
+        "x": 88,
+        "y": 651,
+        "w": 84,
+        "h": 98
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16,
+        "y": 15,
+        "w": 84,
+        "h": 98
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 114
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://free-tex-packer.com",
+    "version": "0.6.7",
+    "image": "boss.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 317,
+      "h": 957
+    },
+    "scale": 1
+  }
+}
