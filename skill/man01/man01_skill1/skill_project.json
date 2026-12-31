@@ -1,0 +1,16 @@
+{
+  "name": "skill_man01",
+  "charge": "ชาร์จ: รวมพลังน้ำเงิน",
+  "travel": "โจมตี: คอมโบสามดาบ",
+  "impact": "โจมตี: คอมโบสามดาบ",
+  "mode": "shot",
+  "chargeT": 1.5,
+  "travelT": 0.9,
+  "arc": 0,
+  "count": 1,
+  "dist": 600,
+  "cs": 1,
+  "ts": 1,
+  "is": 1.3,
+  "frames": 1
+}

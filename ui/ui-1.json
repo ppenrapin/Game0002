@@ -1,0 +1,2295 @@
+{
+  "frames": {
+    "2x/ribbons/ribbon_teal.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 318,
+        "h": 114
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 116
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_blue_disabled.png": {
+      "frame": {
+        "x": 318,
+        "y": 0,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_blue_hover.png": {
+      "frame": {
+        "x": 636,
+        "y": 0,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_blue_normal.png": {
+      "frame": {
+        "x": 954,
+        "y": 0,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_green_hover.png": {
+      "frame": {
+        "x": 1272,
+        "y": 0,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_green_normal.png": {
+      "frame": {
+        "x": 1590,
+        "y": 0,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_blue_disabled.png": {
+      "frame": {
+        "x": 1908,
+        "y": 0,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_pink_hover.png": {
+      "frame": {
+        "x": 318,
+        "y": 110,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_pink_normal.png": {
+      "frame": {
+        "x": 0,
+        "y": 114,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_red_hover.png": {
+      "frame": {
+        "x": 636,
+        "y": 110,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_red_normal.png": {
+      "frame": {
+        "x": 954,
+        "y": 110,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_teal_hover.png": {
+      "frame": {
+        "x": 1272,
+        "y": 110,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_teal_normal.png": {
+      "frame": {
+        "x": 1590,
+        "y": 110,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_blue_hover.png": {
+      "frame": {
+        "x": 1908,
+        "y": 126,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_wood_hover.png": {
+      "frame": {
+        "x": 318,
+        "y": 220,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_wood_normal.png": {
+      "frame": {
+        "x": 0,
+        "y": 224,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_yellow_hover.png": {
+      "frame": {
+        "x": 636,
+        "y": 220,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_yellow_normal.png": {
+      "frame": {
+        "x": 954,
+        "y": 220,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_blue_pressed.png": {
+      "frame": {
+        "x": 1272,
+        "y": 220,
+        "w": 318,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 11,
+        "w": 318,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_green_pressed.png": {
+      "frame": {
+        "x": 1590,
+        "y": 220,
+        "w": 318,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 11,
+        "w": 318,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_blue_normal.png": {
+      "frame": {
+        "x": 1908,
+        "y": 252,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_pink_pressed.png": {
+      "frame": {
+        "x": 1272,
+        "y": 320,
+        "w": 318,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 11,
+        "w": 318,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_red_pressed.png": {
+      "frame": {
+        "x": 1590,
+        "y": 320,
+        "w": 318,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 11,
+        "w": 318,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_green_hover.png": {
+      "frame": {
+        "x": 1908,
+        "y": 378,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_teal_pressed.png": {
+      "frame": {
+        "x": 318,
+        "y": 330,
+        "w": 318,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 11,
+        "w": 318,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_wood_pressed.png": {
+      "frame": {
+        "x": 0,
+        "y": 420,
+        "w": 318,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 11,
+        "w": 318,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/ribbons/ribbon_teal_tail_right.png": {
+      "frame": {
+        "x": 0,
+        "y": 334,
+        "w": 94,
+        "h": 86
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 13,
+        "w": 94,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 116
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/ribbons/ribbon_blue_tail_left.png": {
+      "frame": {
+        "x": 94,
+        "y": 334,
+        "w": 93,
+        "h": 86
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 13,
+        "w": 93,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 116
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/ribbons/ribbon_green_tail_left.png": {
+      "frame": {
+        "x": 187,
+        "y": 334,
+        "w": 93,
+        "h": 86
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 13,
+        "w": 93,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 116
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_yellow_pressed.png": {
+      "frame": {
+        "x": 636,
+        "y": 330,
+        "w": 318,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 11,
+        "w": 318,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/bars/bar_fill_blue.png": {
+      "frame": {
+        "x": 954,
+        "y": 330,
+        "w": 300,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 36
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/bars/bar_fill_green.png": {
+      "frame": {
+        "x": 954,
+        "y": 366,
+        "w": 300,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 36
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/bars/bar_fill_red.png": {
+      "frame": {
+        "x": 954,
+        "y": 402,
+        "w": 300,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 36
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/bars/bar_fill_teal.png": {
+      "frame": {
+        "x": 318,
+        "y": 430,
+        "w": 300,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 36
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/bars/bar_fill_yellow.png": {
+      "frame": {
+        "x": 618,
+        "y": 430,
+        "w": 300,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 36
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/tabs/tab_blue_active.png": {
+      "frame": {
+        "x": 1254,
+        "y": 420,
+        "w": 191,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 191,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/tabs/tab_green_active.png": {
+      "frame": {
+        "x": 918,
+        "y": 438,
+        "w": 191,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 191,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_green_normal.png": {
+      "frame": {
+        "x": 1109,
+        "y": 438,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/tabs/tab_pink_active.png": {
+      "frame": {
+        "x": 1445,
+        "y": 420,
+        "w": 191,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 191,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/tabs/tab_red_active.png": {
+      "frame": {
+        "x": 1636,
+        "y": 420,
+        "w": 191,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 191,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/icons/emblem_fish.png": {
+      "frame": {
+        "x": 1827,
+        "y": 420,
+        "w": 58,
+        "h": 38
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 13,
+        "w": 58,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/tabs/tab_teal_active.png": {
+      "frame": {
+        "x": 1827,
+        "y": 504,
+        "w": 191,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 191,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/icons/arrow_right.png": {
+      "frame": {
+        "x": 1827,
+        "y": 458,
+        "w": 46,
+        "h": 45
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9,
+        "y": 10,
+        "w": 46,
+        "h": 45
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/tabs/tab_yellow_active.png": {
+      "frame": {
+        "x": 1235,
+        "y": 562,
+        "w": 191,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 191,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_pink_hover.png": {
+      "frame": {
+        "x": 1109,
+        "y": 564,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/panels/panel_wood.png": {
+      "frame": {
+        "x": 1426,
+        "y": 562,
+        "w": 190,
+        "h": 190
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 190,
+        "h": 190
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/panels/panel_yellow.png": {
+      "frame": {
+        "x": 1616,
+        "y": 562,
+        "w": 190,
+        "h": 190
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 190,
+        "h": 190
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/slots/slot_common.png": {
+      "frame": {
+        "x": 1806,
+        "y": 646,
+        "w": 190,
+        "h": 190
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 190,
+        "h": 190
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/icons/marker_down.png": {
+      "frame": {
+        "x": 1996,
+        "y": 646,
+        "w": 49,
+        "h": 38
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 13,
+        "w": 49,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/icons/arrow_left.png": {
+      "frame": {
+        "x": 1996,
+        "y": 684,
+        "w": 45,
+        "h": 45
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 10,
+        "w": 45,
+        "h": 45
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/icons/arrow_up.png": {
+      "frame": {
+        "x": 1996,
+        "y": 729,
+        "w": 45,
+        "h": 45
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 10,
+        "w": 45,
+        "h": 45
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/slots/slot_empty.png": {
+      "frame": {
+        "x": 318,
+        "y": 466,
+        "w": 190,
+        "h": 190
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 190,
+        "h": 190
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/slots/slot_legendary.png": {
+      "frame": {
+        "x": 0,
+        "y": 580,
+        "w": 190,
+        "h": 190
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 190,
+        "h": 190
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_pink_normal.png": {
+      "frame": {
+        "x": 190,
+        "y": 520,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_red_hover.png": {
+      "frame": {
+        "x": 190,
+        "y": 646,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/slots/slot_locked.png": {
+      "frame": {
+        "x": 0,
+        "y": 770,
+        "w": 190,
+        "h": 190
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 190,
+        "h": 190
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/slots/slot_rare.png": {
+      "frame": {
+        "x": 508,
+        "y": 466,
+        "w": 190,
+        "h": 190
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 190,
+        "h": 190
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/slots/slot_uncommon.png": {
+      "frame": {
+        "x": 698,
+        "y": 466,
+        "w": 190,
+        "h": 190
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 190,
+        "h": 190
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/tabs/tab_blue_inactive.png": {
+      "frame": {
+        "x": 888,
+        "y": 580,
+        "w": 163,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 163,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/tabs/tab_green_inactive.png": {
+      "frame": {
+        "x": 1051,
+        "y": 690,
+        "w": 163,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 163,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/tabs/tab_pink_inactive.png": {
+      "frame": {
+        "x": 1214,
+        "y": 704,
+        "w": 163,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 163,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/tabs/tab_red_inactive.png": {
+      "frame": {
+        "x": 1214,
+        "y": 846,
+        "w": 163,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 163,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/tabs/tab_teal_inactive.png": {
+      "frame": {
+        "x": 1214,
+        "y": 988,
+        "w": 163,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 163,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/tabs/tab_yellow_inactive.png": {
+      "frame": {
+        "x": 1377,
+        "y": 752,
+        "w": 163,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 163,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_red_normal.png": {
+      "frame": {
+        "x": 1540,
+        "y": 752,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_teal_hover.png": {
+      "frame": {
+        "x": 1666,
+        "y": 752,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_teal_normal.png": {
+      "frame": {
+        "x": 1792,
+        "y": 836,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_wood_hover.png": {
+      "frame": {
+        "x": 1918,
+        "y": 836,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_wood_normal.png": {
+      "frame": {
+        "x": 1540,
+        "y": 878,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_yellow_hover.png": {
+      "frame": {
+        "x": 1666,
+        "y": 878,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_yellow_normal.png": {
+      "frame": {
+        "x": 1377,
+        "y": 894,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/round/button_round_wood_pressed.png": {
+      "frame": {
+        "x": 1792,
+        "y": 962,
+        "w": 126,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 11,
+        "w": 126,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/round/button_round_yellow_pressed.png": {
+      "frame": {
+        "x": 1918,
+        "y": 1004,
+        "w": 126,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 11,
+        "w": 126,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_blue_pressed.png": {
+      "frame": {
+        "x": 1918,
+        "y": 1120,
+        "w": 126,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 11,
+        "w": 126,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_green_pressed.png": {
+      "frame": {
+        "x": 1918,
+        "y": 1236,
+        "w": 126,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 11,
+        "w": 126,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_pink_pressed.png": {
+      "frame": {
+        "x": 1503,
+        "y": 1004,
+        "w": 126,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 11,
+        "w": 126,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_red_pressed.png": {
+      "frame": {
+        "x": 1377,
+        "y": 1020,
+        "w": 126,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 11,
+        "w": 126,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_teal_pressed.png": {
+      "frame": {
+        "x": 1629,
+        "y": 1004,
+        "w": 126,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 11,
+        "w": 126,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_wood_pressed.png": {
+      "frame": {
+        "x": 1755,
+        "y": 1078,
+        "w": 126,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 11,
+        "w": 126,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_yellow_pressed.png": {
+      "frame": {
+        "x": 1629,
+        "y": 1120,
+        "w": 126,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 11,
+        "w": 126,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/panels/tooltip.png": {
+      "frame": {
+        "x": 1503,
+        "y": 1120,
+        "w": 126,
+        "h": 94
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 94
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 96
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/ribbons/ribbon_red_tail_left.png": {
+      "frame": {
+        "x": 1755,
+        "y": 1194,
+        "w": 93,
+        "h": 86
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 13,
+        "w": 93,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 116
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/ribbons/ribbon_teal_tail_left.png": {
+      "frame": {
+        "x": 316,
+        "y": 656,
+        "w": 93,
+        "h": 86
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 13,
+        "w": 93,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 116
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_green_disabled.png": {
+      "frame": {
+        "x": 1908,
+        "y": 0,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_pink_disabled.png": {
+      "frame": {
+        "x": 1908,
+        "y": 0,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_red_disabled.png": {
+      "frame": {
+        "x": 1908,
+        "y": 0,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_teal_disabled.png": {
+      "frame": {
+        "x": 1908,
+        "y": 0,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_wood_disabled.png": {
+      "frame": {
+        "x": 1908,
+        "y": 0,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/square/button_square_yellow_disabled.png": {
+      "frame": {
+        "x": 1908,
+        "y": 0,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_green_disabled.png": {
+      "frame": {
+        "x": 318,
+        "y": 0,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_pink_disabled.png": {
+      "frame": {
+        "x": 318,
+        "y": 0,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_red_disabled.png": {
+      "frame": {
+        "x": 318,
+        "y": 0,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_teal_disabled.png": {
+      "frame": {
+        "x": 318,
+        "y": 0,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_wood_disabled.png": {
+      "frame": {
+        "x": 318,
+        "y": 0,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "2x/buttons/wide/button_wide_yellow_disabled.png": {
+      "frame": {
+        "x": 318,
+        "y": 0,
+        "w": 318,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 318,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 112
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://free-tex-packer.com",
+    "version": "0.6.7",
+    "image": "ui-1.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2045,
+      "h": 1352
+    },
+    "scale": 1
+  }
+}
